@@ -1,0 +1,324 @@
+{
+  "dataset": "IBM HR Analytics Employee Attrition (Kaggle: pavansubhasht)",
+  "n_employees": 1470,
+  "attrition_base_rate": 0.1612,
+  "features_numeric": [
+    "OverTimeFlag",
+    "MonthlyIncome",
+    "YearsAtCompany",
+    "JobSatisfaction",
+    "EnvironmentSatisfaction",
+    "WorkLifeBalance",
+    "JobInvolvement",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "DistanceFromHome",
+    "TrainingTimesLastYear",
+    "BusinessTravelLevel",
+    "TenureRatio",
+    "RoleStagnation",
+    "PromotionGap",
+    "JobHopRate"
+  ],
+  "features_categorical": [
+    "Department"
+  ],
+  "benchmark": [
+    {
+      "Model": "Logistic Regression",
+      "Threshold": 0.5,
+      "ROC-AUC": 0.8246,
+      "Precision": 0.3793,
+      "Recall": 0.7021,
+      "F1-Score": 0.4925,
+      "Accuracy": 0.7687
+    },
+    {
+      "Model": "Logistic Regression (Youden cutoff)",
+      "Threshold": 0.464,
+      "ROC-AUC": 0.8246,
+      "Precision": 0.3542,
+      "Recall": 0.7234,
+      "F1-Score": 0.4755,
+      "Accuracy": 0.7449
+    },
+    {
+      "Model": "Random Forest",
+      "Threshold": 0.5,
+      "ROC-AUC": 0.7705,
+      "Precision": 0.4872,
+      "Recall": 0.4043,
+      "F1-Score": 0.4419,
+      "Accuracy": 0.8367
+    }
+  ],
+  "roc_auc_holdout": 0.8246,
+  "roc_auc_cv_full": 0.8195,
+  "protected_excluded": [
+    "Age",
+    "IsSingle",
+    "IsMale"
+  ],
+  "roc_auc_cv_with_protected": 0.8242,
+  "roc_auc_cv_without_protected": 0.8195,
+  "mitigation": {
+    "description": "Replaced age-accumulating counts (NumCompaniesWorked, YearsSinceLastPromotion) with career-normalised rates (JobHopRate, PromotionGap).",
+    "roc_auc_cv_before": 0.8155,
+    "roc_auc_cv_after": 0.8195,
+    "groups": [
+      {
+        "Attribute": "Gender",
+        "Group": "Female",
+        "CalibrationRatioBefore": 1.1382,
+        "TPRBefore": 0.7931,
+        "CalibrationRatioAfter": 1.1393,
+        "TPRAfter": 0.8276,
+        "CalibrationRatioReference": 0.9683,
+        "TPRReference": 0.7701
+      },
+      {
+        "Attribute": "Gender",
+        "Group": "Male",
+        "CalibrationRatioBefore": 0.8965,
+        "TPRBefore": 0.7267,
+        "CalibrationRatioAfter": 0.8975,
+        "TPRAfter": 0.7133,
+        "CalibrationRatioReference": 0.9853,
+        "TPRReference": 0.7533
+      },
+      {
+        "Attribute": "Age Band",
+        "Group": "30-39",
+        "CalibrationRatioBefore": 1.0906,
+        "TPRBefore": 0.7865,
+        "CalibrationRatioAfter": 1.0688,
+        "TPRAfter": 0.764,
+        "CalibrationRatioReference": 1.0616,
+        "TPRReference": 0.764
+      },
+      {
+        "Attribute": "Age Band",
+        "Group": "40-49",
+        "CalibrationRatioBefore": 1.4572,
+        "TPRBefore": 0.6765,
+        "CalibrationRatioAfter": 1.3894,
+        "TPRAfter": 0.6765,
+        "CalibrationRatioReference": 1.279,
+        "TPRReference": 0.6765
+      },
+      {
+        "Attribute": "Age Band",
+        "Group": "50+",
+        "CalibrationRatioBefore": 0.9896,
+        "TPRBefore": 0.5217,
+        "CalibrationRatioAfter": 0.9659,
+        "TPRAfter": 0.5217,
+        "CalibrationRatioReference": 0.8074,
+        "TPRReference": 0.4783
+      },
+      {
+        "Attribute": "Age Band",
+        "Group": "<30",
+        "CalibrationRatioBefore": 0.7047,
+        "TPRBefore": 0.8022,
+        "CalibrationRatioAfter": 0.7599,
+        "TPRAfter": 0.8352,
+        "CalibrationRatioReference": 0.8297,
+        "TPRReference": 0.8571
+      },
+      {
+        "Attribute": "Marital Status",
+        "Group": "Divorced",
+        "CalibrationRatioBefore": 1.2177,
+        "TPRBefore": 0.7879,
+        "CalibrationRatioAfter": 1.222,
+        "TPRAfter": 0.7879,
+        "CalibrationRatioReference": 1.1497,
+        "TPRReference": 0.8182
+      },
+      {
+        "Attribute": "Marital Status",
+        "Group": "Married",
+        "CalibrationRatioBefore": 1.1197,
+        "TPRBefore": 0.6071,
+        "CalibrationRatioAfter": 1.1077,
+        "TPRAfter": 0.6548,
+        "CalibrationRatioReference": 0.9618,
+        "TPRReference": 0.5833
+      },
+      {
+        "Attribute": "Marital Status",
+        "Group": "Single",
+        "CalibrationRatioBefore": 0.8272,
+        "TPRBefore": 0.8417,
+        "CalibrationRatioAfter": 0.8364,
+        "TPRAfter": 0.8167,
+        "CalibrationRatioReference": 0.9443,
+        "TPRReference": 0.8667
+      }
+    ],
+    "rejected": [
+      "Reweighing by gender: no effect (no feature carries gender signal).",
+      "Adding JobRole: higher AUC but widened the gender gap in leavers caught.",
+      "Group-specific cutoffs: would use age/gender at decision time.",
+      "Train with protected attributes, score them neutralised: lowered AUC and worsened under-30 calibration."
+    ]
+  },
+  "youden_cutoff": 0.4645,
+  "youden_tpr": 0.7895,
+  "youden_fpr": 0.2708,
+  "backtest_leavers_flagged_medium_or_high": 0.8059,
+  "backtest_active_flagged_high": 0.0795,
+  "risk_thresholds": {
+    "low_max": 0.4,
+    "high_min": 0.7
+  },
+  "coefficients": [
+    {
+      "Feature": "OverTimeFlag",
+      "Coefficient": 0.7092,
+      "Label": "Works Overtime",
+      "OddsRatio": 2.0324
+    },
+    {
+      "Feature": "MonthlyIncome",
+      "Coefficient": -0.6147,
+      "Label": "Monthly Income",
+      "OddsRatio": 0.5408
+    },
+    {
+      "Feature": "YearsAtCompany",
+      "Coefficient": 0.2087,
+      "Label": "Years at Company",
+      "OddsRatio": 1.2321
+    },
+    {
+      "Feature": "JobSatisfaction",
+      "Coefficient": -0.3857,
+      "Label": "Job Satisfaction",
+      "OddsRatio": 0.68
+    },
+    {
+      "Feature": "EnvironmentSatisfaction",
+      "Coefficient": -0.3944,
+      "Label": "Environment Satisfaction",
+      "OddsRatio": 0.6741
+    },
+    {
+      "Feature": "WorkLifeBalance",
+      "Coefficient": -0.1531,
+      "Label": "Work-Life Balance",
+      "OddsRatio": 0.8581
+    },
+    {
+      "Feature": "JobInvolvement",
+      "Coefficient": -0.3656,
+      "Label": "Job Involvement",
+      "OddsRatio": 0.6938
+    },
+    {
+      "Feature": "RelationshipSatisfaction",
+      "Coefficient": -0.1864,
+      "Label": "Relationship Satisfaction",
+      "OddsRatio": 0.83
+    },
+    {
+      "Feature": "StockOptionLevel",
+      "Coefficient": -0.3981,
+      "Label": "Stock Option Level",
+      "OddsRatio": 0.6716
+    },
+    {
+      "Feature": "DistanceFromHome",
+      "Coefficient": 0.2695,
+      "Label": "Distance From Home",
+      "OddsRatio": 1.3092
+    },
+    {
+      "Feature": "TrainingTimesLastYear",
+      "Coefficient": -0.1995,
+      "Label": "Trainings Last Year",
+      "OddsRatio": 0.8192
+    },
+    {
+      "Feature": "BusinessTravelLevel",
+      "Coefficient": 0.446,
+      "Label": "Business Travel",
+      "OddsRatio": 1.5621
+    },
+    {
+      "Feature": "TenureRatio",
+      "Coefficient": 0.0476,
+      "Label": "Tenure Ratio",
+      "OddsRatio": 1.0488
+    },
+    {
+      "Feature": "RoleStagnation",
+      "Coefficient": -0.4926,
+      "Label": "Role Stagnation",
+      "OddsRatio": 0.611
+    },
+    {
+      "Feature": "PromotionGap",
+      "Coefficient": 0.2767,
+      "Label": "Promotion Gap",
+      "OddsRatio": 1.3188
+    },
+    {
+      "Feature": "JobHopRate",
+      "Coefficient": 0.4779,
+      "Label": "Job-Hop Rate",
+      "OddsRatio": 1.6127
+    },
+    {
+      "Feature": "Department: Research & Development",
+      "Coefficient": -0.3829,
+      "Label": "Department: Research & Development",
+      "OddsRatio": 0.6819
+    },
+    {
+      "Feature": "Department: Sales",
+      "Coefficient": 0.3622,
+      "Label": "Department: Sales",
+      "OddsRatio": 1.4365
+    }
+  ],
+  "personas": [
+    {
+      "RiskPersona": "Persona A: Overtime-heavy \u00b7 Stable careers \u00b7 Short commuters",
+      "Employees": 47,
+      "AvgRisk": 0.8,
+      "MedianIncome": 4081.0,
+      "AvgAge": 36.57,
+      "AvgTenure": 5.83,
+      "OvertimePct": 95.74,
+      "AvgSatisfaction": 2.6,
+      "NoStockPct": 63.83,
+      "TopDepartment": "Research & Development"
+    },
+    {
+      "RiskPersona": "Persona B: Long-tenured \u00b7 Higher earners \u00b7 Frequent travellers",
+      "Employees": 14,
+      "AvgRisk": 0.79,
+      "MedianIncome": 9551.5,
+      "AvgAge": 44.86,
+      "AvgTenure": 18.5,
+      "OvertimePct": 57.14,
+      "AvgSatisfaction": 2.54,
+      "NoStockPct": 57.14,
+      "TopDepartment": "Research & Development"
+    },
+    {
+      "RiskPersona": "Persona C: Job-hoppers \u00b7 No overtime \u00b7 New joiners",
+      "Employees": 34,
+      "AvgRisk": 0.79,
+      "MedianIncome": 4085.5,
+      "AvgAge": 38.24,
+      "AvgTenure": 3.15,
+      "OvertimePct": 23.53,
+      "AvgSatisfaction": 2.6,
+      "NoStockPct": 41.18,
+      "TopDepartment": "Research & Development"
+    }
+  ]
+}

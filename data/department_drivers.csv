@@ -1,0 +1,65 @@
+Department,Feature,Label,Coefficient,OddsRatio,Headcount,Leavers,Reliability
+All Departments,OverTimeFlag,Works Overtime,0.688327665786798,1.9903841609058206,1470,237,Good
+All Departments,MonthlyIncome,Monthly Income,-0.49043562874851915,0.6123595746363601,1470,237,Good
+All Departments,Age,Age,-0.3008285571668539,0.740204664653859,1470,237,Good
+All Departments,YearsAtCompany,Years at Company,-0.21019948388024245,0.8104225636065864,1470,237,Good
+All Departments,YearsSinceLastPromotion,Years Since Promotion,0.37356556791294193,1.4529058244230355,1470,237,Good
+All Departments,JobSatisfaction,Job Satisfaction,-0.35050458175388516,0.7043326066591362,1470,237,Good
+All Departments,EnvironmentSatisfaction,Environment Satisfaction,-0.38112860978273533,0.6830900319097477,1470,237,Good
+All Departments,WorkLifeBalance,Work-Life Balance,-0.16353038464735103,0.8491406977689521,1470,237,Good
+All Departments,JobInvolvement,Job Involvement,-0.36774293088380117,0.6922951265120124,1470,237,Good
+All Departments,RelationshipSatisfaction,Relationship Satisfaction,-0.14680946066388098,0.8634584845496942,1470,237,Good
+All Departments,StockOptionLevel,Stock Option Level,-0.17986230882162502,0.835385228669192,1470,237,Good
+All Departments,DistanceFromHome,Distance From Home,0.25115117218210115,1.2855044021486746,1470,237,Good
+All Departments,NumCompaniesWorked,Prior Employers,0.3241541211126336,1.3828604186829063,1470,237,Good
+All Departments,TrainingTimesLastYear,Trainings Last Year,-0.16735339100717878,0.8459006248369454,1470,237,Good
+All Departments,BusinessTravelLevel,Business Travel,0.4146250209665711,1.5138029898694305,1470,237,Good
+All Departments,IsSingle,Single,0.3293371123612257,1.390046378427598,1470,237,Good
+Human Resources,OverTimeFlag,Works Overtime,0.36434004293333977,1.439563644384051,63,12,Low (small sample)
+Human Resources,MonthlyIncome,Monthly Income,-0.41315141622613016,0.6615621040065508,63,12,Low (small sample)
+Human Resources,Age,Age,-1.186805250587387,0.30519472893157207,63,12,Low (small sample)
+Human Resources,YearsAtCompany,Years at Company,-0.032250705334367344,0.9682638027470089,63,12,Low (small sample)
+Human Resources,YearsSinceLastPromotion,Years Since Promotion,-0.2984673374391434,0.7419545155888534,63,12,Low (small sample)
+Human Resources,JobSatisfaction,Job Satisfaction,-0.6928555606716837,0.5001458312067374,63,12,Low (small sample)
+Human Resources,EnvironmentSatisfaction,Environment Satisfaction,-0.25450525395849255,0.7752999796861565,63,12,Low (small sample)
+Human Resources,WorkLifeBalance,Work-Life Balance,0.22834169659905681,1.2565145988526267,63,12,Low (small sample)
+Human Resources,JobInvolvement,Job Involvement,-0.2816143077003875,0.754564658194557,63,12,Low (small sample)
+Human Resources,RelationshipSatisfaction,Relationship Satisfaction,0.31312297353934904,1.367689710331002,63,12,Low (small sample)
+Human Resources,StockOptionLevel,Stock Option Level,-0.25557251287084637,0.7744729752655074,63,12,Low (small sample)
+Human Resources,DistanceFromHome,Distance From Home,0.6106976248598304,1.841715777433388,63,12,Low (small sample)
+Human Resources,NumCompaniesWorked,Prior Employers,0.3394273136502854,1.4041432266025278,63,12,Low (small sample)
+Human Resources,TrainingTimesLastYear,Trainings Last Year,-0.7270250067817068,0.48334480077209585,63,12,Low (small sample)
+Human Resources,BusinessTravelLevel,Business Travel,0.23349844739270095,1.2630108669294997,63,12,Low (small sample)
+Human Resources,IsSingle,Single,-0.25951040023798766,0.7714291849051473,63,12,Low (small sample)
+Research & Development,OverTimeFlag,Works Overtime,0.7116107975162864,2.037270246898402,961,133,Good
+Research & Development,MonthlyIncome,Monthly Income,-0.6648713623239673,0.5143396869132734,961,133,Good
+Research & Development,Age,Age,-0.25127508112619884,0.777808381722413,961,133,Good
+Research & Development,YearsAtCompany,Years at Company,-0.11063027590177704,0.8952696905257154,961,133,Good
+Research & Development,YearsSinceLastPromotion,Years Since Promotion,0.3830000637806329,1.4666781236140545,961,133,Good
+Research & Development,JobSatisfaction,Job Satisfaction,-0.3455412818512995,0.7078371103743696,961,133,Good
+Research & Development,EnvironmentSatisfaction,Environment Satisfaction,-0.40370043771676456,0.6678441522256542,961,133,Good
+Research & Development,WorkLifeBalance,Work-Life Balance,-0.22029480998505044,0.8022822422788506,961,133,Good
+Research & Development,JobInvolvement,Job Involvement,-0.263040555289415,0.7687107213932078,961,133,Good
+Research & Development,RelationshipSatisfaction,Relationship Satisfaction,-0.2395508332915149,0.7869812674769667,961,133,Good
+Research & Development,StockOptionLevel,Stock Option Level,-0.23167889125736002,0.7932007861243603,961,133,Good
+Research & Development,DistanceFromHome,Distance From Home,0.1867809429412678,1.2053632128074347,961,133,Good
+Research & Development,NumCompaniesWorked,Prior Employers,0.30989775134675757,1.3632857128773777,961,133,Good
+Research & Development,TrainingTimesLastYear,Trainings Last Year,-0.19017000058175038,0.8268185623584723,961,133,Good
+Research & Development,BusinessTravelLevel,Business Travel,0.3373802951773587,1.401271859352593,961,133,Good
+Research & Development,IsSingle,Single,0.31805587447866507,1.374453055930059,961,133,Good
+Sales,OverTimeFlag,Works Overtime,0.7052072190272931,2.0242661079184994,446,92,Good
+Sales,MonthlyIncome,Monthly Income,-0.23637594468384013,0.7894838158916356,446,92,Good
+Sales,Age,Age,-0.27875296906593267,0.7567268150595511,446,92,Good
+Sales,YearsAtCompany,Years at Company,-0.3353137350928905,0.7151136948931682,446,92,Good
+Sales,YearsSinceLastPromotion,Years Since Promotion,0.3795646567872343,1.4616481323117787,446,92,Good
+Sales,JobSatisfaction,Job Satisfaction,-0.27446647816811587,0.759977479659238,446,92,Good
+Sales,EnvironmentSatisfaction,Environment Satisfaction,-0.3678511999291304,0.6922201764370387,446,92,Good
+Sales,WorkLifeBalance,Work-Life Balance,-0.1580964893835031,0.8537673985040442,446,92,Good
+Sales,JobInvolvement,Job Involvement,-0.45475690147698167,0.634602220060639,446,92,Good
+Sales,RelationshipSatisfaction,Relationship Satisfaction,-0.07993329936968617,0.9231779208822988,446,92,Good
+Sales,StockOptionLevel,Stock Option Level,-0.05297369570660043,0.9484049592765033,446,92,Good
+Sales,DistanceFromHome,Distance From Home,0.27063813219638705,1.3108006479992058,446,92,Good
+Sales,NumCompaniesWorked,Prior Employers,0.3488131087270221,1.4173842688366969,446,92,Good
+Sales,TrainingTimesLastYear,Trainings Last Year,-0.08818140061846197,0.9155947722001119,446,92,Good
+Sales,BusinessTravelLevel,Business Travel,0.5622094435966117,1.754544788667758,446,92,Good
+Sales,IsSingle,Single,0.46946633000825183,1.5991405521310447,446,92,Good

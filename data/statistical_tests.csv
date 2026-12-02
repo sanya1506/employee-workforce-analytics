@@ -1,0 +1,10 @@
+Test,Feature,Statistic,p_value,Significant,Finding
+Chi-square,OverTime,87.56429365828768,8.15842372153832e-21,True,Attrition ranges 10.4% (No) to 30.5% (Yes)
+Chi-square,Department,10.79600732241067,0.004525606574479633,True,Attrition ranges 13.8% (Research & Development) to 20.6% (Sales)
+Chi-square,JobRole,86.19025367670434,2.752481638050657e-15,True,Attrition ranges 2.5% (Research Director) to 39.8% (Sales Representative)
+Chi-square,MaritalStatus,46.163676540848705,9.45551106034083e-11,True,Attrition ranges 10.1% (Divorced) to 25.5% (Single)
+Chi-square,BusinessTravel,24.182413685655174,5.608614476449931e-06,True,Attrition ranges 8.0% (Non-Travel) to 24.9% (Travel_Frequently)
+Mann-Whitney U,MonthlyIncome,100620.5,2.950830917288873e-14,True,"Median $3,202 for leavers vs $5,204 for stayers"
+Mann-Whitney U,Age,106859.0,5.304342075341702e-11,True,Median 32.0 for leavers vs 36.0 for stayers
+Mann-Whitney U,DistanceFromHome,164225.5,0.0023870470273627984,True,Median 9.0 for leavers vs 7.0 for stayers
+Mann-Whitney U,YearsAtCompany,102582.0,2.916191369956416e-13,True,Median 3.0 for leavers vs 6.0 for stayers
